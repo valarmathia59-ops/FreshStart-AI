@@ -1,0 +1,28 @@
+[
+  {
+    "source": "Demo",
+    "company": "Sample Technology Ltd",
+    "role": "Python Developer - Entry Level",
+    "location": "Chennai",
+    "salary": "Not disclosed",
+    "job_type": "Full-time",
+    "experience": "Fresher (sample)",
+    "skills": "Python, SQL, Flask",
+    "description": "Illustrative sample only, not a real vacancy.",
+    "apply_link": "",
+    "eligibility": "Demo data only."
+  },
+  {
+    "source": "Demo",
+    "company": "Example Digital Studio",
+    "role": "Junior Web Developer",
+    "location": "Coimbatore",
+    "salary": "Not disclosed",
+    "job_type": "Full-time",
+    "experience": "0-1 years (sample)",
+    "skills": "HTML, CSS, JavaScript",
+    "description": "Illustrative sample only, not a real vacancy.",
+    "apply_link": "",
+    "eligibility": "Demo data only."
+  }
+]
